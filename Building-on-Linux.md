@@ -2,7 +2,7 @@
 
 1. Install the dependencies
 
-libboost-all-dev
+libboost-all-dev 
 libcgal-dev
 libocct-data-exchange-dev
 libocct-draw-dev
