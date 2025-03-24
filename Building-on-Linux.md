@@ -15,6 +15,7 @@ libocct-visualization-dev
 libgmp-dev
 libmpfr-dev
 libxml2-dev
+libeigen3-dev
 ```
 
 Note that with OCCT 7.9 we no longer need to use our own fork.
